@@ -18,7 +18,7 @@ Setup mariatcl           mariatcl-0.1.2.7z            mariatcl.bawt
 Setup mysqltcl           mysqltcl-3.052.2.7z            mysqltcl.bawt
 Setup obmysqltcl          obmysqltcl-0.1.7z              obmysqltcl.bawt
 #Setup db2tcl             db2tcl-2.0.1.1.7z              db2tcl.bawt
-Setup pgtcl              pgtcl-2.1.1.2.7z               pgtcl.bawt
+Setup pgtcl              pgtcl-2.1.1.3.7z               pgtcl.bawt
 # Pure Tcl/Tk packages.
 Setup awthemes           awthemes-10.4.0.7z             awthemes.bawt
 Setup ticklecharts	     ticklecharts-3.2.8.7z	        ticklecharts.bawt
